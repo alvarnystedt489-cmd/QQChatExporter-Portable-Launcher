@@ -1,0 +1,49 @@
+THIRD-PARTY NOTICES
+===================
+
+QQ Chat Exporter Portable Launcher is an independent third-party launcher.
+It is not affiliated with or endorsed by Tencent, NapCat, or QQ Chat Exporter.
+
+1. QQ Chat Exporter (QCE)
+-------------------------
+Project: https://github.com/shuakami/qq-chat-exporter
+License: GNU General Public License v3.0
+Source and license: https://github.com/shuakami/qq-chat-exporter/tree/v6.4.4
+
+This repository and its release ZIP contain no QCE binaries or QCE source code.
+At the user's explicit request, the build script downloads the unmodified
+NapCat-QCE-Windows-x64-v6.4.4.zip from the official QCE Release, verifies its
+pinned SHA-256, and copies its plugin, server and frontend into a locally
+generated portable directory. QCE remains subject to its own license.
+
+2. NapCat
+---------
+Original project: https://github.com/NapNeko/NapCatQQ
+Archive repository used by QCE's official build script:
+https://github.com/XingYunStar/NapCatQQ
+Copyright (c) 2024 Mlikiowa
+License: Limited Redistribution License for NapCat
+License text: https://github.com/NapNeko/NapCatQQ/blob/main/LICENSE
+
+This repository and its release ZIP contain no NapCat binaries, source code,
+modified files or patches. The build script downloads the unmodified
+NapCat.Shell.Windows.Node.zip v4.18.42 from the archive repository and verifies
+its pinned SHA-256. NapCat is not relicensed and no additional rights are granted.
+
+NapCat's license includes redistribution, notice and non-commercial terms.
+Review the full upstream license before redistributing any generated directory
+that contains NapCat. In particular, the license states that modified code must
+not be publicly released. This project does not modify NapCat.
+
+3. QQ
+-----
+QQ is a product and trademark of its respective rights holder. This repository
+and its release ZIP contain no QQ client, runtime library, account data or chat
+data. The local build script copies runtime files only from the user's own QQNT
+installation into a directory on the same computer. Do not upload that generated
+runtime unless you have the necessary rights.
+
+4. .NET Framework
+-----------------
+The original launcher is built against Microsoft's .NET Framework 4.x system
+libraries. No Microsoft library or redistributable is bundled.

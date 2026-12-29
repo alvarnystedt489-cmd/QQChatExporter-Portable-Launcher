@@ -1,0 +1,16 @@
+cache/
+.build-*/
+QQChatExporter/
+exports/
+scheduled-exports/
+userdata/
+data/
+logs/
+verification/
+*.log
+*.db
+*.db-wal
+*.db-shm
+security.json
+webui.json
+qrcode.png
