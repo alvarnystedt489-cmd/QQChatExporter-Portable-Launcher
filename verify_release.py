@@ -14,6 +14,7 @@ REQUIRED = {
     'RELEASE_NOTES.md',
     'THIRD-PARTY-NOTICES.txt',
     'build.cmd',
+    'package_release.py',
     'dist/QQChatExporter.exe',
     'dist/StopQQChatExporter.exe',
     'src/Launcher.cs',
